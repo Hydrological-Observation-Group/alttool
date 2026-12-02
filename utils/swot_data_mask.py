@@ -6,12 +6,12 @@ import geopandas as gpd
 from pyproj import CRS
 
 def swot_pixc_mask(pixc_nc, 
-                    vars_sel=['latitude', 'longitude', 'height', \
-                              'solid_earth_tide', 'pole_tide', \
-                              'load_tide_fes', 'iono_cor_gim_ka', 'geoid',\
-                              'pixel_area'], 
-                    region_gdf=None, 
-                    path_save=None):
+                  vars_sel=['latitude', 'longitude', 'height', \
+                            'solid_earth_tide', 'pole_tide', \
+                            'load_tide_fes', 'iono_cor_gim_ka', 'geoid',\
+                            'pixel_area'], 
+                  region_gdf=None, 
+                  path_save=None):
     """
     des: read the SWOT_L2_HR_PIXC data and select the variables within the given geometry.    
     args:
