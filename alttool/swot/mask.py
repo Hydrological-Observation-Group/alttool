@@ -3,6 +3,7 @@
 ### des: read the SWOT data and select the variables within the given geometry.
 
 import geopandas as gpd
+import rioxarray  # Register the xarray .rio accessor used by swot_raster_mask.
 from pyproj import CRS
 
 def swot_pixc_mask(pixc_nc, 
